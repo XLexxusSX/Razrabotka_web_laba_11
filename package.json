@@ -1,0 +1,17 @@
+{
+  "name": "lab11",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build --base ./ --outDir docs"
+  },
+  "dependencies": {
+    "react": "17.0.2",
+    "react-dom": "17.0.2"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  },
+  "type": "module"
+}

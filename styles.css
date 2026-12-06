@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  background-color: #cee2ff;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 860px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #15558e;
+  margin-top: 0;
+}
+
+.card {
+  display: inline-block;
+  vertical-align: top;
+  padding: 15px;
+  margin: 0 15px 10px 0;
+  border: 1px solid #ccc;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.counter {
+  background-color: #354853;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+.counter h3 {
+  margin: 0 0 15px;
+  font-size: 40px;
+}
+
+button {
+  background-color: #69b994;
+  color: white;
+  border: 0;
+  padding: 8px 18px;
+  margin: 3px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.hello {
+  background-color: #4c9a9d;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+.hello h3 {
+  font-size: 26px;
+  margin: 0 0 15px;
+}
+
+.hello input,
+.hello button {
+  display: block;
+  box-sizing: border-box;
+  width: 220px;
+  max-width: 100%;
+  margin: 6px auto;
+  padding: 8px;
+  font-size: 16px;
+}
+
+.hello button {
+  background-color: white;
+  color: #4c9a9d;
+}
+
+.clock {
+  text-align: center;
+}
+
+.clock h1 {
+  font-size: 64px;
+  color: #39424a;
+  font-variant-numeric: tabular-nums;
+  margin: 15px 0;
+}
